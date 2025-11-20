@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackHunters.net</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="https://forms.yandex.ru/_static/embed.js"></script>
+</head>
+<body>
+    <header>
+        <div id="logo" onclick="slowScroll('#top')">
+            <span>HackHunters</span>
+        </div>
+        <div id="about">
+            <a href="#" onclick="slowScroll('#main')" target="Возможности">Предложения</a>
+            <a href="#" onclick="slowScroll('#overview')" title="Преимущества">Наше приложение</a>
+            <a href="#" onclick="slowScroll('#contacts')" title="Контакты">Контакты</a>
+            <a href="#" onclick="slowScroll('#faq')" title="Ответы на вопросы">FAQ</a>
+        </div>
+    </header>
+
+    <div id="top">
+        <h1>ВШЭ ПСБ.Хак</h1>
+        <h3>Быстро. Ярко. Безопастно</h3>
+        <h3>Приложение команды HackHunters</h3>
+    </div>
+
+    <div id="main">
+        <div class="intro">
+            <h2>У нас есть все, что Вы хотите!</h2>
+            <span>Широкий выбор предложений по оптимальной цене</span>
+        </div>
+        <div class="text">
+            <span>
+                Наше приложение, созданное при сотрудничестве с ПСБ банком, 
+                дает возможности студентам отправиться в любое путешение с максимальной скидкой. 
+                Все, что Вам нужно, - оформить мульти-подписку в банке ПСБ.
+                И Вы станете участником нашей программы, которая поможет Вам побывать во многих уголоках мира и страны по оптимальной цене.
+            </span>
+        </div>
+    </div>
+
+    <div id="overview">
+        <h2>Как мы создали наше приложение?</h2>
+        <h4>Мы работаем открыто. Что гарантирует Вашу безопастность</h4>
+        
+        <div class="img">
+            <img src="https://el-shop-keys.ru/wp-content/uploads/2023/02/p1_3637658_6f7dbfb3-jpg-450x450.webp" alt="">
+            <span>GPT travel</span>
+        </div>
+        <div class="img">
+            <img src="https://img2.wtftime.ru/store/2020/10/07/qOF0WH15.jpg" alt="">
+            <span>Карта с аутентичными местами</span>
+        </div>
+        <div class="img">
+            <img src="https://static.tildacdn.com/tild3565-3039-4465-b838-613665623137/Tricount.png" alt="">
+            <span>Tricount</span>
+        </div>
+    </div>
+    <div id="contacts">
+        <center>
+            <h5>Оставляейте Ваши заявки здесь</h5>
+        </center>
+        <form id="form_input">
+            <iframe src="https://forms.yandex.ru/cloud/66eaabe5d046883487d35ee2/?iframe=1" frameborder="0" name="ya-form-66eaabe5d046883487d35ee2" width="100%"></iframe>
+        </form>
+    </div>
+
+    <div id="faq">
+        <div>
+            <span class="title">Оплата</span><br>
+            <span class="heading">Как будет проходить оплата?</span>
+            <p>Вся оплата проходит через ПСБ карту студента. Стоимость поездки не влючает стоимость подписки. 
+                Но благодаря подписке Вы можете узнать о самых выгодных приложениях.</p>
+        </div>
+        <div>
+            <span class="title">Информация</span><br>
+            <span class="heading">Что входит в услуги сервиса?</span>
+            <p>Оформление подписки позвалит Вам узнать о самых выгодных турестических предложениях. Благодаря прямому сотрудничеству ПСБ банка и отелей Вы можете получить максимальную скибку. 
+                Также система предполагает наличие кэшбека, который увеличивается в зависимости от числа Ваших путешествий.</p>
+        </div>
+        <div>
+            <span class="title">Гарантии</span><br>
+            <span class="heading">Какие есть гарантии?</span>
+            <p>Наше приложение действует открыто. Мы гарантируем Вам состоятельность поезки и обеспечиваем Вашу безопастность благодаря системе стахования банка ПСБ.</p>
+            <span class="heading">Победят ли HackHunters?</span>
+            <p>Да.</p>
+        </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        function slowScroll(id) {
+            $('html, body').animate({
+                scrollTop: $(id).offset().top
+            }, 500);
+        }
+        $(document).on("scroll", function() {
+            if($(window).scrollTop() === 0)
+                $("header").removeClass("fixed");
+            else
+                $("header").attr("class", "fixed")
+        });
+    </script>
+</body>
+</html>
